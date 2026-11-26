@@ -1,0 +1,30 @@
+@font-face {
+    font-family: "Roboto-google-fonts";
+    src: url("./fonts/Roboto/Roboto-VariableFont_wdth,wght.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Google-Sans-google-fonts";
+    src: url("./fonts/Google_Sans/GoogleSans-VariableFont_GRAD,opsz,wght.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Inter-google-fonts";
+    src: url("./fonts/Google_Sans/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+}
+@font-face {
+    font-family: "Be-Vietnam-Pro-Medium-google-fonts";
+    src: url("./fonts/Be_Vietnam_Pro/BeVietnamPro-Medium.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Be-Vietnam-Pro-Bold-google-fonts";
+    src: url("./fonts/Be_Vietnam_Pro/BeVietnamPro-Bold.ttf") format("truetype");
+}
+
+html, body {
+    font-family: "Google-Sans-google-fonts", "Roboto-google-fonts", "Inter-google-fonts", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: initial;
+    box-sizing: border-box;
+    width: 100%;
+}
