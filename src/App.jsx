@@ -557,9 +557,17 @@ ER  -
 						</span>	
 						<p
 							style={{
-								margin: 0, fontSize: 13, lineHeight: 1.5, overflowWrap: "anywhere", color: "#555"
+								margin: 0, fontSize: 13, lineHeight: 1.5, overflowWrap: "anywhere", color: "#555",
 							}}
 						>
+							<span
+								style={{
+									fontWeight: "600",
+									color: '#000'
+								}}
+							>
+								[1]{"\u00A0".repeat(5)}
+							</span>
 							{citation.format("bibliography", { format: "text", template: "apa", lang: "en-US" }).trim().split(/(https?:\/\/\S+)/g).map((part, i) =>
 								i % 2 === 1 ? (
 								<a
